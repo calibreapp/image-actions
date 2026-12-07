@@ -32,7 +32,7 @@
     "@octokit/action": "^8.0.4",
     "ejs": "^7.0.2",
     "p-throttle": "^8.1.1",
-    "sharp": "^0.35.5"
+    "sharp": "^0.35.6"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
